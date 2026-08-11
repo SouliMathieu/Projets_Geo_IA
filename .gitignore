@@ -1,0 +1,16 @@
+# Données brutes lourdes - jamais commitées, pas nécessaires pour comprendre le notebook
+*.tif
+*.tiff
+*.rar
+*.zip
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.cpg
+*.prj
+*.geojson
+dataset/
+worldpop/
+shp_2026/
+communes/
